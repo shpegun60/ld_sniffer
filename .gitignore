@@ -1,0 +1,33 @@
+# Qt Creator / qmake
+.qtcreator/
+build/
+debug/
+release/
+*.pro.user
+.qmake.stash
+Makefile*
+
+# Generated Qt files (in-source builds)
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# Compiler / linker outputs
+*.o
+*.obj
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Runtime wrapper artifacts (in-source builds)
+ld_sniffer.ini
+ld_sniffer.log
+ld_sniffer_rules.json
+ld.exe
+ld.bfd.exe
+arm-none-eabi-ld.exe
+arm-none-eabi-ld.bfd.exe
